@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1d">
+  <title>A Letter for the New Year</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <main>
+    <section class="hero" aria-labelledby="year-title">
+      <p class="eyebrow">A midnight letter · 31 December 2026</p>
+      <h1 id="year-title">Welcome, <span>2027</span></h1>
+      <p class="hero-subtitle">For every moment yet to come</p>
+
+      <button class="envelope" id="openLetter" type="button" aria-label="Open the New Year's letter" aria-expanded="false">
+        <span class="seal"><span>♡</span></span>
+        <span class="wax-glow"></span>
+        <span class="envelope-copy">Open my letter</span>
+      </button>
+    </section>
+
+    <section class="letter-section" id="letter" aria-labelledby="letter-title">
+      <article class="letter">
+        <header class="letter-header">
+          <p>For <span>My babyy</span></p>
+          <time datetime="2027-01-01">January 1, 2027</time>
+        </header>
+
+        <h2 id="letter-title">HIII MY LOVEEE,</h2>
+
+        <div class="letter-body">
+          <p>HIII BABYYY, as 2026 ends I want to say thank you for all the memories we've made together.</p>
+          <p>You have really brought joy to my life this year, like bru i didn't even think I would find love again much more pa na ikaw. But yeahh you really made 2026 very special to mee, like everytime you ask about my day makes it instantly better thats why I always say im okay except the days where I was really struggling but even on those days you never failed to make me smile.</p>
+          <p>I wish that this 2027 will be better especially with you, I wish we could make more happy memories together and stregthen our relashionship and overcome hard challenges as we go along the year.</p>
+          <p>I hope that we will never give up on each other even when things look grim for us I hope we will still choose each other.</p>
+          <p>Anyways mao ranaa hehe I LOVE YOUUUU and no matter what this year brings, I WILL always want it to be you by my side babyy &lt;3</p>
+        </div>
+
+        <div class="letter-signature">
+          <p>With all my love,</p>
+          <p class="signature">miaL</p>
+        </div>
+
+        <div class="final-wish">
+          <span></span>
+          <p>Here’s to us and to everything waiting ahead.</p>
+          <span></span>
+        </div>
+
+        <div class="heart-drawing" id="heartDrawing">
+          <p class="heart-prompt">Complete the heart to seal this letter</p>
+          <canvas id="heartCanvas" width="300" height="180" aria-label="Draw the right half of the heart"></canvas>
+          <p class="heart-status" id="heartStatus" aria-live="polite">Draw the missing half</p>
+          <div class="closed-seal" aria-hidden="true">
+            <span>♡</span>
+            <p>Letter sealed with love</p>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>Made with love · 2027</footer>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Mute piano music" aria-pressed="false" hidden>
+    <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="music-label">Music on</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
